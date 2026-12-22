@@ -1,3 +1,4 @@
+```markdown
 # Parallel & GPU Computing Laboratory (PGC Lab)
 
 [![Course](https://img.shields.io/badge/Course-Parallel%20%26%20GPU%20Computing-blue.svg)](#)
@@ -38,7 +39,7 @@ A comprehensive laboratory repository featuring empirical benchmarks, microarchi
 
 Every laboratory experiment is structured into an independent, self-contained sub-repository featuring source implementations, build automation (`Makefile`), empirical terminal screenshots, automated chart generation scripts, and detailed technical reports:
 
-```
+```text
 PGC_Lab/
 ├── README.md                                           # Master Laboratory Catalog & Benchmark Hub
 ├── .gitignore                                          # Global build and runtime artifact ignore rules
@@ -110,7 +111,7 @@ PGC_Lab/
     ├── .gitignore                                      # Build artifact exclusions
     ├── docs/
     │   └── Exp_5_Neural_Network_Layers_in_CUDA.pdf     # Official syllabus laboratory manual
-    │── images/                                         # Empirical screenshots & benchmark charts
+    ├── images/                                         # Empirical screenshots & benchmark charts
     │   ├── 01_nvidia_smi_environment.png               # Host GPU environment verification
     │   ├── 02_vcvarsall_and_nvcc_compilation.png       # MSVC build tools & nvcc compilation
     │   ├── 03_neural_network_execution_output.png      # Execution logs & speedup measurements
@@ -140,9 +141,10 @@ PGC_Lab/
 
 ---
 
-## 👨‍💻 Author
+## 👤 Author
 
-- **Anusha Hebasur**
-- GitHub: [@anushahebsur28](https://github.com/anushahebsur28)
+- **Akshatha M.**
+- GitHub Repository Owner: [@akshatha067](https://github.com/akshatha067)
 - Department of Computer Science and Engineering (Artificial Intelligence)
 - Course: Parallel and GPU Computing (26ECAC304)
+```
