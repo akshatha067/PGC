@@ -1,4 +1,4 @@
-```markdown
+
 # Parallel & GPU Computing Laboratory (PGC Lab)
 
 [![Course](https://img.shields.io/badge/Course-Parallel%20%26%20GPU%20Computing-blue.svg)](#)
